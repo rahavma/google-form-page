@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Form Submission</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSceXwRl2U4_yVexXt7jTm_OTmRLOZDPDDXfIhxY8xMeDui3Dw/viewform?embedded=true" width="640" height="11317" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
+  <script>
+    let submitted = false;
+
+    function handleLoad() {
+      // Google Forms redirects to "formResponse" after submit
+      if (submitted) {
+        // Reload page after submission to reset the form
+        setTimeout(() => {
+          window.location.reload();
+        }, 1500);
+      }
+      submitted = true;
+    }
+  </script>
+
+</body>
+</html>
